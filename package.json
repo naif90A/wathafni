@@ -1,0 +1,18 @@
+{
+  "name": "safeer",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Arabic job-application desk. TinyFish applies to matching roles after the user signs in.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "imapflow": "^2.12.2",
+    "mailparser": "^3.15.4",
+    "mammoth": "^1.9.0",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.6",
+    "pdf-parse": "^1.1.1"
+  }
+}

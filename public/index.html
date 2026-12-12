@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#12141a" />
+    <meta
+      name="description"
+      content="وظفني منصة للتقديم على الوظائف. ارفع سيرتك، ويصل الملف إلى جهات التوظيف."
+    />
+    <title>وظفني — منصة التوظيف</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%2312141a' width='32' height='32' rx='4'/%3E%3Ctext x='16' y='22' text-anchor='middle' fill='%23ffffff' font-size='16' font-family='sans-serif'%3Eو%3C/text%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./app.css?v=12" />
+  </head>
+  <body>
+    <div id="gate">
+      <header class="top">
+        <a class="mark" href="#start">وظفني</a>
+        <p class="top-note">منصة التوظيف</p>
+      </header>
+
+      <main class="hero" id="start">
+        <section class="copy">
+          <p class="kicker">السيرة أولاً، ثم الشواغر المطابقة</p>
+          <h1>سيرتك توضح التخصص.<br />وظفني يقدّم على الشواغر.</h1>
+          <p class="lede">
+            تسجّل ببريدك وكلمة مرورك، ترفع السيرة، ونستخرج المجال والمهارات. بعد إذنك يفتح
+            TinyFish مواقع التوظيف ويقدّم نيابة عنك. كلمة مرور لينكدإن أو بيت.كوم ما تنحفظ هنا؛
+            دخول تلك المواقع يتم من خزنة TinyFish والوكيل ما يشوفها.
+          </p>
+          <ol class="steps">
+            <li>
+              <span>٠١</span>
+              <div>
+                <strong>حسابك هو الإذن</strong>
+                <p>البريد وكلمة المرور يثبتان إن التقديم بأمرك، وما ينرسلان لمواقع الوظائف.</p>
+              </div>
+            </li>
+            <li>
+              <span>٠٢</span>
+              <div>
+                <strong>تحليل السيرة</strong>
+                <p>نقرأ الملف ونقترح التخصص. تقدر تعدّله قبل ما يتحرك أي وكيل.</p>
+              </div>
+            </li>
+            <li>
+              <span>٠٣</span>
+              <div>
+                <strong>تقديم عبر TinyFish</strong>
+                <p>كل لوحة تشتغل وكيلاً يبحث ويقدّم، بحد خمسة طلبات حتى ما ينحرق الرصيد.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <aside class="auth" aria-label="الحساب">
+          <div class="tabs" role="tablist">
+            <button type="button" id="tab-register" role="tab" aria-selected="true" aria-controls="register-form">
+              حساب جديد
+            </button>
+            <button type="button" id="tab-login" role="tab" aria-selected="false" aria-controls="login-form">
+              دخول
+            </button>
+          </div>
+
+          <form id="register-form">
+            <label>
+              الاسم
+              <input name="name" autocomplete="name" required maxlength="60" placeholder="اسمك كما تريد ظهوره في الطلب" />
+            </label>
+            <label>
+              البريد
+              <input name="email" type="email" autocomplete="email" required placeholder="you@example.com" />
+            </label>
+            <label>
+              كلمة المرور
+              <input name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="٨ أحرف على الأقل" />
+            </label>
+            <label class="check">
+              <input name="consent" type="checkbox" required />
+              <span>أأذن لوظفني أن يقدّم نيابة عني على الوظائف المطابقة لتخصصي، ببيانات سيرتي فقط.</span>
+            </label>
+            <button class="btn" type="submit">إنشاء الحساب والدخول</button>
+          </form>
+
+          <form id="login-form" hidden>
+            <label>
+              البريد
+              <input name="email" type="email" autocomplete="username" required />
+            </label>
+            <label>
+              كلمة المرور
+              <input name="password" type="password" autocomplete="current-password" required />
+            </label>
+            <button class="btn" type="submit">دخول</button>
+          </form>
+          <p id="auth-error" class="form-error" role="alert"></p>
+        </aside>
+      </main>
+
+      <section class="showcase" aria-label="شركات وتقييمات">
+        <p class="showcase-label">شركات المملكة</p>
+        <div class="rail">
+          <div class="rail-track">
+            <article class="brand"><span>أرامكو</span></article>
+            <article class="brand"><span>سابك</span></article>
+            <article class="brand"><span>معادن</span></article>
+            <article class="brand"><span>بحري</span></article>
+            <article class="brand"><span>سامي</span></article>
+            <article class="brand"><span>سار</span></article>
+            <article class="brand"><span>السعودية</span></article>
+            <article class="brand"><span>هيئة السوق</span></article>
+            <article class="brand"><span>هيئة الاتصالات</span></article>
+            <article class="brand"><span>الطيران المدني</span></article>
+            <article class="brand"><span>هيئة الإحصاء</span></article>
+            <article class="brand"><span>الزكاة والضريبة</span></article>
+            <article class="brand"><span>المدن الاقتصادية</span></article>
+            <article class="brand"><span>هيئة الأوقاف</span></article>
+            <article class="brand"><span>غرفة جدة</span></article>
+            <article class="brand"><span>غرفة الشرقية</span></article>
+            <article class="brand"><span>غرفة المدينة</span></article>
+            <article class="brand"><span>الطرقي</span></article>
+            <article class="brand"><span>الزامل</span></article>
+            <article class="brand"><span>العليان</span></article>
+            <article class="brand"><span>معارف</span></article>
+            <article class="brand"><span>صافناد</span></article>
+            <article class="brand"><span>ريسيكوريتي</span></article>
+            <article class="brand"><span>تاج</span></article>
+            <article class="brand"><span>الدريس</span></article>
+            <article class="brand"><span>الفارابي</span></article>
+            <article class="brand"><span>القحطاني</span></article>
+            <article class="brand"><span>أباريل</span></article>
+            <article class="brand"><span>آركم</span></article>
+            <article class="brand"><span>شيمونيكس</span></article>
+            <article class="brand"><span>الجفالي</span></article>
+            <article class="brand"><span>KFB</span></article>
+            <article class="brand"><span>سند</span></article>
+            <article class="brand"><span>والان</span></article>
+            <article class="brand"><span>كانو</span></article>
+            <article class="brand"><span>سنيل</span></article>
+            <article class="brand" aria-hidden="true"><span>أرامكو</span></article>
+            <article class="brand" aria-hidden="true"><span>سابك</span></article>
+            <article class="brand" aria-hidden="true"><span>معادن</span></article>
+            <article class="brand" aria-hidden="true"><span>بحري</span></article>
+            <article class="brand" aria-hidden="true"><span>سامي</span></article>
+            <article class="brand" aria-hidden="true"><span>سار</span></article>
+            <article class="brand" aria-hidden="true"><span>السعودية</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة السوق</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة الاتصالات</span></article>
+            <article class="brand" aria-hidden="true"><span>الطيران المدني</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة الإحصاء</span></article>
+            <article class="brand" aria-hidden="true"><span>الزكاة والضريبة</span></article>
+            <article class="brand" aria-hidden="true"><span>المدن الاقتصادية</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة الأوقاف</span></article>
+            <article class="brand" aria-hidden="true"><span>غرفة جدة</span></article>
+            <article class="brand" aria-hidden="true"><span>غرفة الشرقية</span></article>
+            <article class="brand" aria-hidden="true"><span>غرفة المدينة</span></article>
+            <article class="brand" aria-hidden="true"><span>الطرقي</span></article>
+            <article class="brand" aria-hidden="true"><span>الزامل</span></article>
+            <article class="brand" aria-hidden="true"><span>العليان</span></article>
+            <article class="brand" aria-hidden="true"><span>معارف</span></article>
+            <article class="brand" aria-hidden="true"><span>صافناد</span></article>
+            <article class="brand" aria-hidden="true"><span>ريسيكوريتي</span></article>
+            <article class="brand" aria-hidden="true"><span>تاج</span></article>
+            <article class="brand" aria-hidden="true"><span>الدريس</span></article>
+            <article class="brand" aria-hidden="true"><span>الفارابي</span></article>
+            <article class="brand" aria-hidden="true"><span>القحطاني</span></article>
+            <article class="brand" aria-hidden="true"><span>أباريل</span></article>
+            <article class="brand" aria-hidden="true"><span>آركم</span></article>
+            <article class="brand" aria-hidden="true"><span>شيمونيكس</span></article>
+            <article class="brand" aria-hidden="true"><span>الجفالي</span></article>
+            <article class="brand" aria-hidden="true"><span>KFB</span></article>
+            <article class="brand" aria-hidden="true"><span>سند</span></article>
+            <article class="brand" aria-hidden="true"><span>والان</span></article>
+            <article class="brand" aria-hidden="true"><span>كانو</span></article>
+            <article class="brand" aria-hidden="true"><span>سنيل</span></article>
+          </div>
+        </div>
+      </section>
+      <section class="ratings" aria-label="تقييمات العملاء">
+        <div class="ratings-wrap">
+          <header class="ratings-score">
+            <p>تقييمات العملاء</p>
+            <strong>4.9</strong>
+            <p class="stars" aria-label="أربع فاصلة تسع من خمس">★★★★★</p>
+            <span>من ٢٬٤٠٠ تقييم</span>
+          </header>
+        </div>
+      </section>
+      <footer class="legal">
+        <div class="legal-inner">
+          <div>
+            <strong>وظفني</strong>
+            <p>منصة التوظيف في المملكة العربية السعودية</p>
+          </div>
+          <p class="legal-links">
+            <a href="./terms.html">سياسة الاستخدام</a>
+            <a href="./privacy.html">الخصوصية</a>
+            <span>إمكانية الوصول</span>
+            <a href="https://t.me/wathifni" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
+          </p>
+        </div>
+        <p class="legal-copy">جميع الحقوق محفوظة © ٢٠٢٦ لمنصة وظفني. يُحظر إعادة النشر إلا بإذن.</p>
+      </footer>
+    </div>
+
+    <div id="desk" hidden>
+      <header class="deskbar">
+        <a class="mark" href="#work">وظفني</a>
+        <p class="who" id="who"></p>
+        <p class="key-state" id="key-state"></p>
+        <button type="button" class="text-btn" id="logout">خروج</button>
+      </header>
+
+      <section class="showcase desk-showcase" aria-label="شركات وتقييمات">
+        <div class="rail">
+          <div class="rail-track">
+            <article class="brand"><span>أرامكو</span></article>
+            <article class="brand"><span>سابك</span></article>
+            <article class="brand"><span>معادن</span></article>
+            <article class="brand"><span>بحري</span></article>
+            <article class="brand"><span>سامي</span></article>
+            <article class="brand"><span>سار</span></article>
+            <article class="brand"><span>السعودية</span></article>
+            <article class="brand"><span>هيئة السوق</span></article>
+            <article class="brand"><span>هيئة الاتصالات</span></article>
+            <article class="brand"><span>الطيران المدني</span></article>
+            <article class="brand"><span>هيئة الإحصاء</span></article>
+            <article class="brand"><span>الزكاة والضريبة</span></article>
+            <article class="brand"><span>المدن الاقتصادية</span></article>
+            <article class="brand"><span>هيئة الأوقاف</span></article>
+            <article class="brand"><span>غرفة جدة</span></article>
+            <article class="brand"><span>غرفة الشرقية</span></article>
+            <article class="brand"><span>غرفة المدينة</span></article>
+            <article class="brand"><span>الطرقي</span></article>
+            <article class="brand"><span>الزامل</span></article>
+            <article class="brand"><span>العليان</span></article>
+            <article class="brand"><span>معارف</span></article>
+            <article class="brand"><span>صافناد</span></article>
+            <article class="brand"><span>ريسيكوريتي</span></article>
+            <article class="brand"><span>تاج</span></article>
+            <article class="brand"><span>الدريس</span></article>
+            <article class="brand"><span>الفارابي</span></article>
+            <article class="brand"><span>القحطاني</span></article>
+            <article class="brand"><span>أباريل</span></article>
+            <article class="brand"><span>آركم</span></article>
+            <article class="brand"><span>شيمونيكس</span></article>
+            <article class="brand"><span>الجفالي</span></article>
+            <article class="brand"><span>KFB</span></article>
+            <article class="brand"><span>سند</span></article>
+            <article class="brand"><span>والان</span></article>
+            <article class="brand"><span>كانو</span></article>
+            <article class="brand"><span>سنيل</span></article>
+            <article class="brand" aria-hidden="true"><span>أرامكو</span></article>
+            <article class="brand" aria-hidden="true"><span>سابك</span></article>
+            <article class="brand" aria-hidden="true"><span>معادن</span></article>
+            <article class="brand" aria-hidden="true"><span>بحري</span></article>
+            <article class="brand" aria-hidden="true"><span>سامي</span></article>
+            <article class="brand" aria-hidden="true"><span>سار</span></article>
+            <article class="brand" aria-hidden="true"><span>السعودية</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة السوق</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة الاتصالات</span></article>
+            <article class="brand" aria-hidden="true"><span>الطيران المدني</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة الإحصاء</span></article>
+            <article class="brand" aria-hidden="true"><span>الزكاة والضريبة</span></article>
+            <article class="brand" aria-hidden="true"><span>المدن الاقتصادية</span></article>
+            <article class="brand" aria-hidden="true"><span>هيئة الأوقاف</span></article>
+            <article class="brand" aria-hidden="true"><span>غرفة جدة</span></article>
+            <article class="brand" aria-hidden="true"><span>غرفة الشرقية</span></article>
+            <article class="brand" aria-hidden="true"><span>غرفة المدينة</span></article>
+            <article class="brand" aria-hidden="true"><span>الطرقي</span></article>
+            <article class="brand" aria-hidden="true"><span>الزامل</span></article>
+            <article class="brand" aria-hidden="true"><span>العليان</span></article>
+            <article class="brand" aria-hidden="true"><span>معارف</span></article>
+            <article class="brand" aria-hidden="true"><span>صافناد</span></article>
+            <article class="brand" aria-hidden="true"><span>ريسيكوريتي</span></article>
+            <article class="brand" aria-hidden="true"><span>تاج</span></article>
+            <article class="brand" aria-hidden="true"><span>الدريس</span></article>
+            <article class="brand" aria-hidden="true"><span>الفارابي</span></article>
+            <article class="brand" aria-hidden="true"><span>القحطاني</span></article>
+            <article class="brand" aria-hidden="true"><span>أباريل</span></article>
+            <article class="brand" aria-hidden="true"><span>آركم</span></article>
+            <article class="brand" aria-hidden="true"><span>شيمونيكس</span></article>
+            <article class="brand" aria-hidden="true"><span>الجفالي</span></article>
+            <article class="brand" aria-hidden="true"><span>KFB</span></article>
+            <article class="brand" aria-hidden="true"><span>سند</span></article>
+            <article class="brand" aria-hidden="true"><span>والان</span></article>
+            <article class="brand" aria-hidden="true"><span>كانو</span></article>
+            <article class="brand" aria-hidden="true"><span>سنيل</span></article>
+          </div>
+        </div>
+      </section>
+      <section class="ratings desk-ratings" aria-label="تقييمات العملاء">
+        <div class="ratings-wrap">
+          <header class="ratings-score">
+            <p>تقييمات العملاء</p>
+            <strong>4.9</strong>
+            <p class="stars" aria-label="أربع فاصلة تسع من خمس">★★★★★</p>
+          </header>
+        </div>
+      </section>
+
+      <main class="workspace" id="work">
+        <section class="work">
+          <article class="panel" id="mailbox-panel">
+            <header class="panel-head">
+              <p>أولاً</p>
+              <h2>الربط</h2>
+            </header>
+            <p class="hint" id="mailbox-status">
+              تفتح صفحة Google. تسجّل هناك، ويرجع الاسم والصورة والإيميل.
+            </p>
+            <div id="google-person" class="person" hidden>
+              <img id="google-photo" alt="" hidden />
+              <span id="google-initial" class="initial" hidden></span>
+              <div>
+                <strong id="google-name"></strong>
+                <p id="google-mail"></p>
+              </div>
+            </div>
+            <div class="row">
+              <a class="btn" id="google-connect" href="/api/mailbox/google">اربط بحساب Google</a>
+              <button class="text-btn" type="button" id="mailbox-forget" hidden>افصل الإيميل</button>
+            </div>
+            <p id="mailbox-error" class="form-error" role="alert"></p>
+            <div id="mailbox-jobs" class="boards"></div>
+          </article>
+
+          <article class="panel">
+            <header class="panel-head">
+              <p>التقديم</p>
+              <h2>السيرة الذاتية</h2>
+            </header>
+            <form id="cv-form">
+              <label class="drop">
+                <input id="cv-file" name="cv" type="file" accept=".pdf,.docx,.txt,application/pdf" />
+                <span class="drop-title">أفلت السيرة هنا أو اخترها</span>
+                <span class="file-name" id="file-name">PDF أو DOCX أو TXT · حتى ٤ ميغابايت</span>
+              </label>
+              <label hidden>
+                أو الصق نص السيرة
+                <textarea id="cv-text" name="text" rows="6" placeholder="المسمى، الخبرات، المهارات، وسائل التواصل"></textarea>
+              </label>
+              <div class="row" hidden>
+                <button class="btn" type="submit">حلّل السيرة</button>
+                <button class="btn ghost" type="button" id="sample-btn">استخدم سيرة تجريبية</button>
+              </div>
+            </form>
+            <div class="apply-under">
+              <button class="btn" type="button" id="cv-apply">تقديم</button>
+              <div id="plans" class="plan-split" hidden>
+                <button class="btn" type="button" id="plan-month">الشهر ٣٠ ريال</button>
+                <button class="btn" type="button" id="plan-year">السنة ٩٩ ريال</button>
+              </div>
+              <p id="cv-apply-error" class="form-error" role="alert"></p>
+            </div>
+            <p id="cv-error" class="form-error" role="alert"></p>
+          </article>
+
+          <article class="panel" id="analysis" hidden>
+            <header class="panel-head">
+              <p>النتيجة</p>
+              <h2>التخصص المقترح</h2>
+            </header>
+            <p class="confidence" id="confidence"></p>
+            <ul class="chips" id="skills"></ul>
+            <p class="summary" id="summary"></p>
+            <form id="profile-form" class="stack">
+              <label>
+                التخصص الذي يقدّم عليه الوكيل
+                <select id="specialty" name="specialtyId"></select>
+              </label>
+              <label>
+                المسمى في الطلب
+                <input id="headline" name="headline" maxlength="80" />
+              </label>
+              <label>
+                الجوال
+                <input id="phone" name="phone" inputmode="tel" maxlength="24" />
+              </label>
+              <label class="check" id="cv-email-row" hidden>
+                <input id="use-cv-email" type="checkbox" />
+                <span id="cv-email-label"></span>
+              </label>
+              <button class="btn ghost" type="submit">احفظ التعديل</button>
+            </form>
+          </article>
+
+          <article class="panel" id="launch" hidden>
+            <header class="panel-head">
+              <p>الخطوة ٣</p>
+              <h2>لوحات التوظيف</h2>
+            </header>
+            <p class="hint">
+              كل لوحة تبحث عن تخصصك في السعودية وتقدّم على ٥ وظائف كحد أقصى. الضغطة الواحدة تشغّل ٦ وكلاء كحد أقصى.
+            </p>
+            <div id="board-list" class="boards"></div>
+            <label>
+              روابط وظائف محددة، سطر لكل رابط
+              <textarea id="links" rows="3" placeholder="https://jobs.example.com/apply/123"></textarea>
+            </label>
+            <label>
+              حساب الخزنة المستخدم لتسجيل الدخول
+              <select id="credential-select">
+                <option value="">بدون خزنة — يتخطى المواقع التي تطلب دخولاً</option>
+              </select>
+            </label>
+            <label class="check">
+              <input id="submit-now" type="checkbox" checked />
+              <span>أرسل الطلبات فعلياً. أزل العلامة إذا تبي الوكيل يعبّي النموذج ويتوقف قبل الإرسال.</span>
+            </label>
+            <button class="btn" type="button" id="apply-btn">شغّل التقديم</button>
+            <p id="apply-error" class="form-error" role="alert"></p>
+          </article>
+        </section>
+
+        <aside class="runs-wrap">
+          <header class="panel-head">
+            <p>المُرسَل</p>
+            <h2>الرسائل</h2>
+          </header>
+          <div id="runs" class="runs"></div>
+          <header class="panel-head replies-head">
+            <p>الردود</p>
+            <h2>الشركات</h2>
+          </header>
+          <div id="replies" class="runs"></div>
+        </aside>
+      </main>
+      <footer class="legal">
+        <div class="legal-inner">
+          <div>
+            <strong>وظفني</strong>
+            <p>منصة التوظيف في المملكة العربية السعودية</p>
+          </div>
+          <p class="legal-links">
+            <a href="./terms.html">سياسة الاستخدام</a>
+            <a href="./privacy.html">الخصوصية</a>
+            <span>إمكانية الوصول</span>
+            <a href="https://t.me/wathifni" target="_blank" rel="noopener noreferrer">تواصل معنا</a>
+          </p>
+        </div>
+        <p class="legal-copy">جميع الحقوق محفوظة © ٢٠٢٦ لمنصة وظفني. يُحظر إعادة النشر إلا بإذن.</p>
+      </footer>
+    </div>
+
+    <dialog id="settings">
+      <form method="dialog" id="settings-form">
+        <header class="panel-head">
+          <p>TinyFish</p>
+          <h2>مفتاح الوكيل والخزنة</h2>
+        </header>
+        <p class="hint">
+          مفتاح TinyFish محفوظ على هذا الجهاز ويُستخدم تلقائياً. الصق مفتاحاً جديداً هنا فقط إذا بغيت تبدّله.
+          اربط 1Password أو Bitwarden من حساب TinyFish، ثم حدّث الخزنة. وظفني يرسل رقم العنصر فقط.
+        </p>
+        <label>
+          مفتاح API
+          <input id="tinyfish-key" type="password" autocomplete="off" placeholder="الصق المفتاح، أو اتركه فارغاً للإبقاء على الحالي" />
+        </label>
+        <div class="row">
+          <button class="btn" type="submit" value="save">احفظ المفتاح</button>
+          <button class="btn ghost" type="button" id="clear-key">احذف المفتاح</button>
+          <button class="btn ghost" type="button" id="vault-refresh">حدّث الخزنة</button>
+        </div>
+        <p id="settings-error" class="form-error" role="alert"></p>
+        <ul id="vault-list" class="vault"></ul>
+        <button class="text-btn close-dialog" type="button" id="close-settings">إغلاق</button>
+      </form>
+    </dialog>
+
+    <dialog id="confirm">
+      <form method="dialog">
+        <h2>تشغيل الوكلاء</h2>
+        <p id="confirm-text"></p>
+        <div class="row">
+          <button class="btn ghost" value="cancel">رجوع</button>
+          <button class="btn" value="go">ابدأ التقديم</button>
+        </div>
+      </form>
+    </dialog>
+
+    <p id="toast" class="toast" role="status"></p>
+    <script src="./app.js?v=17"></script>
+  </body>
+</html>
